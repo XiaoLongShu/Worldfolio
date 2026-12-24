@@ -1,7 +1,7 @@
 
 # Worldfolio
 
-**Your Minecraft Worlds, Organized.**
+**Your Worlds, Organized.**
 
 Worldfolio is an open-source desktop application designed to help Minecraft Java Edition players manage, protect, explore, and document their worlds.
 
